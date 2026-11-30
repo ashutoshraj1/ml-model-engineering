@@ -1,0 +1,20 @@
+{
+  "http": {
+    "requests": 300,
+    "p50_ms": 10.361789499967244,
+    "p95_ms": 12.341526500003399,
+    "p99_ms": 15.68719881999072
+  },
+  "batch": {
+    "rows": 20,
+    "seconds": 0.006665294000015365,
+    "records_per_second": 3000.6178272037055
+  },
+  "robustness": {
+    "missing_value": "PASS",
+    "unseen_category": "PASS",
+    "extreme_numeric": "PASS (scores; flag for domain review)",
+    "unseen_category_api": "PASS",
+    "malformed_age_api": "PASS (422 rejected)"
+  }
+}
