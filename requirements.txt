@@ -1,0 +1,10 @@
+# Colab Python 3.12/3.13-compatible binary wheels.
+# NumPy and pandas are provided by the Colab runtime; intentionally do not reinstall
+# them because pandas 2.2.3 may fall back to a source build on newer Python runtimes.
+scikit-learn==1.6.1
+joblib==1.4.2
+fastapi==0.115.5
+uvicorn==0.32.1
+requests==2.32.3
+httpx==0.27.2
+reportlab==4.2.5
